@@ -1,0 +1,21 @@
+{
+  "defaultVoice": "mahaputra",
+  "defaultModel": "eleven_flash_v2_5",
+  "outputFormat": "mp3_44100_128",
+  "enableCache": true,
+  "enableNotifications": true,
+  "delayBetweenRequestsMs": 500,
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.78,
+    "style": 0.35,
+    "use_speaker_boost": true
+  },
+  "voices": {
+    "mahaputra": "v70fYBHUOrHA3AKIBjPq",
+    "rafandra": "v70fYBHUOrHA3AKIBjPq",
+    "dany_saputra": "x5tvfc5X0Qh4cqmLpgrs",
+    "putra": "RWiGLY9uXI70QL540WNd",
+    "mark": "UgBBYS2sOqTuMpoF3BR0"
+  }
+}

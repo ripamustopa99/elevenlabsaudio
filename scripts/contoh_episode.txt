@@ -1,0 +1,5 @@
+@voice: mahaputra
+@model: eleven_flash_v2_5
+---
+Di Kota Digital, setiap minggu selalu keluar tren update versi terbaru biar warga nggak dianggap ketinggalan zaman.
+Suatu pagi, Niko berdiri di depan toko sambil menghela nafas panjang.

@@ -1,0 +1,27 @@
+# Environment & API Secrets (WAJIB diabaikan agar API Key tidak bocor ke GitHub)
+.env
+.env.*
+!.env.example
+
+# Output audio hasil generate
+output/*
+!output/.gitkeep
+
+# Log error lokal
+logs/*
+!logs/.gitkeep
+
+# Index cache lokal
+cache/*
+!cache/.gitkeep
+
+# Dependencies (jika suatu saat ditambah)
+node_modules/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
